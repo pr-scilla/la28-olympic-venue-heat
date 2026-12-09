@@ -9,15 +9,15 @@ This analysis uses Landsat Collection 2 Level-2 surface temperature data to inve
 
 ## Repository Structure
 
-```{python}
+```
 la28-olympic-venue-heat
 └─── README.md
 └─── la28-peak-summer-heat-analysis.ipynb    # notebook containing analysis code
-└───.gitignore
-     └───data                                # folder containing data files for analysis
-         └───la28-facilities.csv             # LA28 venue data
-         └───tl_2026_us_uac20                # TIGER Census urban area data files
-             └───tl_2026_us_uac20 shapefile
+└─── data                                    # folder containing data files for analysis
+     └───la28-facilities.csv                 # LA28 venue data
+     └───tl_2026_us_uac20                    # TIGER Census urban area data files
+        └───tl_2026_us_uac20 shapefile
+└───.gitignore                               # data/ added to .gitignore
 ```
 
 ## Data Access
